@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use Raksha Mobile OS or its OneOS integration patches in your research or engineering, please cite it using these metadata."
 type: software
 title: "Raksha Mobile OS (Awakening Edition): Sovereign Android 17 Edge-AI and Cybersecurity Dual-Boot Environment"
-version: "1.0.1-awakening"
+version: "1.0.2-awakening"
 date-released: "2026-12-04"
 license: Apache-2.0
 repository-code: "https://github.com/PasanRS/Raksha-Mobile-OS"
