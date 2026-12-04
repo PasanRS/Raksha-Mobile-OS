@@ -8,6 +8,7 @@
   <a href="#-on-device-ai--openclaw"><img src="https://img.shields.io/badge/Local_AI-Qwen3.5--4B_%2B_OpenClaw-22C55E?style=for-the-badge&logo=openai&logoColor=030712" alt="Local AI"/></a>
   <a href="#-security--rf-hardware-lab"><img src="https://img.shields.io/badge/Security-Kali_NetHunter_%2B_Dolphy_RF-FF3355?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali NetHunter + Dolphy"/></a>
   <a href="ATTRIBUTIONS.md"><img src="https://img.shields.io/badge/License-Apache_2.0_%2F_GPL--3.0-A855F7?style=for-the-badge" alt="License"/></a>
+  <a href="https://doi.org/10.5281/zenodo.24814472"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24814472-F59E0B?style=for-the-badge&logo=zenodo&logoColor=030712" alt="Zenodo DOI 10.5281/zenodo.24814472"/></a>
 </p>
 
 <h3>

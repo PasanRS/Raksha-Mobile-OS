@@ -3,6 +3,7 @@ message: "If you use Raksha Mobile OS or its OneOS integration patches in your r
 type: software
 title: "Raksha Mobile OS (Awakening Edition): Sovereign Android 17 Edge-AI and Cybersecurity Dual-Boot Environment"
 version: "1.0.2-awakening"
+doi: "10.5281/zenodo.24814472"
 date-released: "2026-12-04"
 license: Apache-2.0
 repository-code: "https://github.com/PasanRS/Raksha-Mobile-OS"
