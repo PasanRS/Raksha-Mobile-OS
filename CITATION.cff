@@ -11,7 +11,7 @@ url: "https://github.com/PasanRS/Raksha-Mobile-OS"
 abstract: >-
   Raksha Mobile OS (Awakening Edition) is a sovereign Android 17 (SDK 37)
   on-device AI and mobile cybersecurity environment engineered to dual-boot
-  without partition wiping alongside stock Samsung One UI 9 via OneOS v0.5.49.
+  without partition wiping alongside stock Samsung One UI 9 via OneOS v0.5.63.
   It integrates local ARM64 llama.cpp inference with Qwen3.5-4B (loopback-only),
   a local OpenClaw agent gateway, full offline Kali NetHunter ARM64 rootfs,
   Dolphy v2.7 RF/NFC/BLE/IR tooling, regional-locale branding RROs, and clean

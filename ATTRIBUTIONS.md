@@ -3,7 +3,7 @@
 **Raksha Mobile OS** stands on the shoulders of extraordinary open-source projects. Every upstream project, author, and license is credited here and preserved in our build artifacts.
 
 > **Important Repository Scope Note**
-> No proprietary vendor firmware, Samsung blobs, Google APKs, or full system images are committed to this Git repository. Our integration with upstream [OneOS](https://github.com/fahadalijaved/OneOS) is published as a clean source patch ([`oneos-patch/raksha-mobile-os-v0.5.36.patch`](oneos-patch/raksha-mobile-os-v0.5.36.patch)) that applies on top of upstream OneOS `v0.5.36`, respecting upstream's `NOTICE` regarding [OneLineage](https://github.com/WeWaffles/OneLineage)-derived session scripts.
+> No proprietary vendor firmware, Samsung blobs, Google APKs, or full system images are committed to this Git repository. Our integration with upstream [OneOS](https://github.com/fahadalijaved/OneOS) is published as a clean source patch ([`oneos-patch/raksha-mobile-os-v0.5.63.patch`](oneos-patch/raksha-mobile-os-v0.5.63.patch)) that applies on top of upstream OneOS `v0.5.63`, respecting upstream's `NOTICE` regarding [OneLineage](https://github.com/WeWaffles/OneLineage)-derived session scripts.
 
 ---
 
@@ -11,7 +11,7 @@
 
 | Project | Authors / Maintainers | License | Role in Raksha Mobile OS |
 |---|---|---|---|
-| **[OneOS](https://github.com/fahadalijaved/OneOS)** (`v0.5.36`) | Fahad Ali Javed & The OneOS Authors | Apache-2.0 (see upstream `NOTICE`) | Container-based dual-boot switcher running Android 17 guests beside stock Samsung One UI without wiping partitions |
+| **[OneOS](https://github.com/fahadalijaved/OneOS)** (`v0.5.63`) | Fahad Ali Javed & The OneOS Authors | Apache-2.0 (see upstream `NOTICE`) | Container-based dual-boot switcher running Android 17 guests beside stock Samsung One UI without wiping partitions |
 | **[OneLineage](https://github.com/WeWaffles/OneLineage)** | WeWaffles | Original upstream permission in OneOS `NOTICE` | Origin of OneOS's container session architecture |
 | **[MysticGSI](https://github.com/MysticGSI/mysticgsi)** | The MysticGSI Authors (incl. TrebleDroid by Pierre-Hugues Husson) | Apache-2.0 | GSI porting toolchain used to prepare the Android 17 system image |
 | **[crDroid Android](https://github.com/crdroidandroid)** & **[LineageOS](https://github.com/LineageOS)** | crDroid & LineageOS Contributors | Apache-2.0 / GPL-2.0 | Android 17 (SDK 37) AOSP base framework and system components |
@@ -38,7 +38,7 @@
 
 ## Raksha Mobile OS Project Maintainer
 
-- **PasanRS** — Raksha Mobile OS integration, Sinhala **"රාක්ෂ"** visual identity & RRO branding overlays (`raksha/rros/`), `RakshaControl` native onboarding & awakening hub (`raksha/control/`), on-device `llama.cpp` + OpenClaw loopback integration (`raksha/scripts/`), and OneOS `v0.5.36` guest `libhwui` + single-wizard patches (`oneos-patch/`).
+- **PasanRS** — Raksha Mobile OS integration, Sinhala **"රාක්ෂ"** visual identity & RRO branding overlays (`raksha/rros/`), `RakshaControl` native onboarding & awakening hub (`raksha/control/`), on-device `llama.cpp` + OpenClaw loopback integration (`raksha/scripts/`), and OneOS `v0.5.63` guest `libhwui` + single-wizard patches (`oneos-patch/`).
 
 ## Trademarks
 Not affiliated with Samsung Electronics, Google LLC, OPPO, OnePlus, or Offensive Security. Galaxy and One UI are trademarks of Samsung Electronics; Android and Pixel are trademarks of Google LLC; Kali NetHunter is a trademark of Offensive Security.

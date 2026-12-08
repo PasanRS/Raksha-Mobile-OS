@@ -1,7 +1,7 @@
 {
   "title": "Raksha Mobile OS (Awakening Edition): Sovereign Android 17 Edge-AI and Cybersecurity Dual-Boot Environment",
   "upload_type": "software",
-  "description": "Sovereign Android 17 (SDK 37) on-device AI and cybersecurity mobile OS running beside stock Samsung One UI 9 with zero partition wiping via OneOS v0.5.49. Integrates loopback-only local Qwen3.5-4B inference via ARM64 llama.cpp, OpenClaw agent gateway, full offline Kali NetHunter ARM64 rootfs, Dolphy v2.7 (NFC/BLE/IR), MindTheGapps 17, custom branding RROs, and source-level OneOS integration patches.",
+  "description": "Sovereign Android 17 (SDK 37) on-device AI and cybersecurity mobile OS running beside stock Samsung One UI 9 with zero partition wiping via OneOS v0.5.63. Integrates loopback-only local Qwen3.5-4B inference via ARM64 llama.cpp, OpenClaw agent gateway, full offline Kali NetHunter ARM64 rootfs, Dolphy v2.7 (NFC/BLE/IR), MindTheGapps 17, custom branding RROs, and source-level OneOS integration patches.",
   "creators": [
     {
       "name": "Senanayake, Pasan Rathsara",
